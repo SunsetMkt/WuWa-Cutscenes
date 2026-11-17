@@ -150,6 +150,7 @@ def get_events_by_CgName(CgName):
         "M0374": ["play_all_sound_m0374"],
         "M0384": ["play_all_sound_m0384"],
         "M0391": ["play_all_sound_m0391", "play_all_sound_m0391_lyric"],
+        "VideoSolarSchoolOP01": ["play_avg_music_3_8_video_p01"],
     }
 
     for i in items:
@@ -160,6 +161,13 @@ def get_events_by_CgName(CgName):
         events.extend(CgName_append_map[CgName])
 
     events = list(dict.fromkeys(events))
+
+    # If no events found, try to use "play_all_sound_" + CgName.lower() as a fallback
+    if not events:
+        print(
+            f"WRN(Snd): {CgName} has no events, using fallback play_all_sound_{CgName.lower()}"
+        )
+        events.append(f"play_all_sound_{CgName.lower()}")
 
     return events
 
