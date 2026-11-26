@@ -6,6 +6,10 @@ import subprocess
 from ffmpegio import ffmpeg
 
 ###### Change this ######
+# Only generate the female Rover version by default.
+# I prefer not to prioritize the male-Rover-centered harem experience,
+# especially given the misogyny women face in gaming communities.
+# Set to False to generate both versions.
 GirlOnly = True  # Only generate Girl version
 
 

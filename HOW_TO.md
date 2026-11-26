@@ -58,3 +58,19 @@ Run `gen_videos_info.py`.
 ## Generate final videos
 
 Run `gen_final_videos_by_info.py`.
+
+## Why Is There a `GirlOnly` Configuration Option?
+
+By default, `GirlOnly` is set to `True`, which means the script only generates cutscene videos featuring the female Rover.
+
+This is a deliberate choice, and there are a few reasons behind it.
+
+First and foremost, I personally dislike and feel uncomfortable with the harem-like experience centered around the male Rover, in which numerous female characters appear to develop romantic or flirtatious interest in him. I find this portrayal confusing and unappealing, and I do not want my own tools to prioritize or conveniently facilitate an experience I have little interest in.
+
+There is also a broader context. Wuthering Waves has a predominantly male-oriented character roster and presentation, while women players are often confronted with misogynistic attitudes and hostility in gaming communities. Their perspectives and preferences are not always given the same consideration as those of male players. In this environment, choosing the female Rover as the default is also a small way of giving priority to a perspective that is otherwise less centered.
+
+This does not mean that I consider the female Rover version inherently feminist, that every male Rover player enjoys a harem fantasy, or that every female player prefers the female Rover. Nor am I trying to prevent anyone from accessing or generating the male Rover version. Player gender, protagonist preference, and sexual orientation are not interchangeable.
+
+I simply want this project to reflect my own preferences and values. I do not want to make a male-Rover-centered harem experience the default output of a tool I maintain. Instead, I choose to make the female Rover version the default.
+
+If you prefer to generate both versions, you can change `GirlOnly` to `False` in `gen_final_videos_by_info.py`. The default is intentional, but it is not a restriction on what you can do with the script.
